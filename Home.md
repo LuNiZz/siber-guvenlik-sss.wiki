@@ -1,0 +1,1 @@
+wikiyi kaldırın :D alakasız duruyo
